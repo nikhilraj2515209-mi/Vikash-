@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My App — Play Store Style</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">PlayMock</div>
+    <div class="search">
+      <input type="search" placeholder="Search apps, games..." />
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/40" alt="profile" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="app-detail">
+      <div class="app-card">
+        <div class="top">
+          <img class="app-icon" src="https://via.placeholder.com/120" alt="App Icon" />
+          <div class="meta">
+            <h1 class="app-title">Mera App — Demo</h1>
+            <div class="developer">Developer: Nikhil</div>
+            <div class="rating-row">
+              <div class="stars" data-rating="4.5"></div>
+              <div class="rating-text">4.5 • 120K reviews</div>
+            </div>
+            <div class="meta-stats">
+              <span>100 MB</span>
+              <span>10,000+</span>
+              <span>Tools</span>
+            </div>
+            <div class="actions">
+              <button id="installBtn" class="install">Install</button>
+              <button class="share">Share</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="description">
+          <h2>About this app</h2>
+          <p>
+            Yeh ek demo description hai jo Play Store jaisa layout dikhata hai. Isko aap apne app ke features,
+            permissions aur changelog se replace kar sakte hain. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+          <details>
+            <summary>Read more</summary>
+            <p>
+              Extended description: isme aap long-form content aur screenshots ke references de sakte hain.
+            </p>
+          </details>
+        </div>
+
+        <div class="reviews">
+          <h2>Reviews</h2>
+          <div class="review-list">
+            <article class="review">
+              <div class="review-head">
+                <strong>Ravi</strong>
+                <span class="review-stars">★★★★☆</span>
+              </div>
+              <p>Bahut accha app. UI clean aur fast.</p>
+            </article>
+            <article class="review">
+              <div class="review-head">
+                <strong>Priya</strong>
+                <span class="review-stars">★★★☆☆</span>
+              </div>
+              <p>Features ache hain lekin kuch bugs hain.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <div class="screenshots">
+        <div class="slider">
+          <button class="nav prev" aria-label="Previous">‹</button>
+          <div class="slides" id="slides">
+            <img src="https://via.placeholder.com/300x600?text=Screen+1" alt="screen1" />
+            <img src="https://via.placeholder.com/300x600?text=Screen+2" alt="screen2" />
+            <img src="https://via.placeholder.com/300x600?text=Screen+3" alt="screen3" />
+          </div>
+          <button class="nav next" aria-label="Next">›</button>
+        </div>
+      </div>
+
+      <div class="similar">
+        <h3>Similar apps</h3>
+        <div class="similar-grid">
+          <div class="sim-card">
+            <img src="https://via.placeholder.com/64" alt="" />
+            <div class="sim-meta">
+              <div class="sim-title">App A</div>
+              <div class="sim-sub">4.2 • Tools</div>
+            </div>
+          </div>
+          <div class="sim-card">
+            <img src="https://via.placeholder.com/64" alt="" />
+            <div class="sim-meta">
+              <div class="sim-title">App B</div>
+              <div class="sim-sub">4.0 • Productivity</div>
+            </div>
+          </div>
+          <div class="sim-card">
+            <img src="https://via.placeholder.com/64" alt="" />
+            <div class="sim-meta">
+              <div class="sim-title">App C</div>
+              <div class="sim-sub">4.7 • Tools</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast">Installing…</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
